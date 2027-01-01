@@ -1,0 +1,231 @@
+---
+name: Overdose Dark Fantasy Roguelike
+colors:
+  surface: '#0f131d'
+  surface-dim: '#0f131d'
+  surface-bright: '#353944'
+  surface-container-lowest: '#0a0e18'
+  surface-container-low: '#171b26'
+  surface-container: '#1c1f2a'
+  surface-container-high: '#262a35'
+  surface-container-highest: '#313540'
+  on-surface: '#dfe2f1'
+  on-surface-variant: '#d8c3ad'
+  inverse-surface: '#dfe2f1'
+  inverse-on-surface: '#2c303b'
+  outline: '#a08e7a'
+  outline-variant: '#534434'
+  surface-tint: '#ffb95f'
+  primary: '#ffc174'
+  on-primary: '#472a00'
+  primary-container: '#f59e0b'
+  on-primary-container: '#613b00'
+  inverse-primary: '#855300'
+  secondary: '#4edea3'
+  on-secondary: '#003824'
+  secondary-container: '#00a572'
+  on-secondary-container: '#00311f'
+  tertiary: '#d5c3ff'
+  on-tertiary: '#3c0091'
+  tertiary-container: '#bda2ff'
+  on-tertiary-container: '#520fbb'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#ffddb8'
+  primary-fixed-dim: '#ffb95f'
+  on-primary-fixed: '#2a1700'
+  on-primary-fixed-variant: '#653e00'
+  secondary-fixed: '#6ffbbe'
+  secondary-fixed-dim: '#4edea3'
+  on-secondary-fixed: '#002113'
+  on-secondary-fixed-variant: '#005236'
+  tertiary-fixed: '#e9ddff'
+  tertiary-fixed-dim: '#d0bcff'
+  on-tertiary-fixed: '#23005c'
+  on-tertiary-fixed-variant: '#5516be'
+  background: '#0f131d'
+  on-background: '#dfe2f1'
+  surface-variant: '#313540'
+typography:
+  display-hero:
+    fontFamily: Space Grotesk
+    fontSize: 56px
+    fontWeight: '700'
+    lineHeight: 64px
+    letterSpacing: -0.03em
+  display-hero-mobile:
+    fontFamily: Space Grotesk
+    fontSize: 36px
+    fontWeight: '700'
+    lineHeight: 44px
+    letterSpacing: -0.02em
+  headline-lg:
+    fontFamily: Space Grotesk
+    fontSize: 36px
+    fontWeight: '600'
+    lineHeight: 44px
+    letterSpacing: -0.02em
+  headline-lg-mobile:
+    fontFamily: Space Grotesk
+    fontSize: 28px
+    fontWeight: '600'
+    lineHeight: 36px
+    letterSpacing: -0.01em
+  headline-md:
+    fontFamily: Space Grotesk
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+    letterSpacing: -0.01em
+  headline-sm:
+    fontFamily: Space Grotesk
+    fontSize: 20px
+    fontWeight: '500'
+    lineHeight: 28px
+  body-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 26px
+  body-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 22px
+  body-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 18px
+  telemetry-combat:
+    fontFamily: JetBrains Mono
+    fontSize: 13px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: -0.01em
+  label-mono-lg:
+    fontFamily: JetBrains Mono
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 18px
+    letterSpacing: 0.06em
+  label-mono-sm:
+    fontFamily: JetBrains Mono
+    fontSize: 11px
+    fontWeight: '500'
+    lineHeight: 14px
+    letterSpacing: 0.08em
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-md: 1.5rem
+  gutter-lg: 2rem
+  margin: 1rem
+  margin-md: 2rem
+  margin-lg: 3rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+---
+
+## Brand & Style
+This design system fuses high-stakes modern dark-fantasy roleplaying with bleeding-edge cyberpunk-grade tactical HUD aesthetics. The atmosphere is abyssal, lethal, and intoxicatingly rewardingâ€”tailored for hardcore dungeon crawlers, roguelike enthusiasts, and tactical theorycrafters who crave instant visual clarity under high-stress encounters.
+
+The design movement bridges **Dark Glassmorphism** and **Tactile HUD Cyber-Fantasy**. Deep obsidian backdrops recede into spatial voids, allowing translucent glass tiles, razor-sharp status telemetry, and glowing chromatic runes to punch forward with immediate legibility. Micro-interactions feel pressurized and physical: inventory slots snap into position, critical damage pulses with visceral light, and potion gauges swirl behind frosted alchemical membranes. The experience evokes descending into an ancient subterranean vault rigged with hyper-precise magical machinery.
+
+## Colors
+The palette balances extreme chromatic luminance against cold, light-swallowing voids. The base canvas is built from abyssal slate, allowing high-saturation status signals to command instant focus without visual fatigue.
+
+- **Primary (`#F59E0B` Amber Gold):** Relic energy, gold reserves, active turn highlights, legendary item tiers, and primary interactive trigger states. Pulsing amber signals opportunity, mastery, and critical strikes.
+- **Secondary (`#10B981` Toxic Emerald):** Alchemical concoctions, stamina reserves, positive health recovery, venom effects, and dungeon flora.
+- **Tertiary (`#8B5CF6` Arcane Purple):** Mana reservoirs, mystic relics, planar portals, enigma runes, and esoteric enchantments.
+- **Danger & Vitality (`#EF4444` Crimson Ruby):** Essential life pools, threat warnings, mortal wound telemetry, and lethal environmental traps.
+- **Neutral Surface Hierarchy:** Rooted in Void Slate (`#0B0F19`) for core background canvas, stepping up through Crypt Slate (`#111827`) for structural frames, and Iron Slate (`#1F2937`) for elevated HUD card planes.
+
+Functional states leverage luminous glow halos (`box-shadow: 0 0 16px var(--color-glow)`) layered atop dark tinted glass surfaces to maintain tactile depth.
+
+## Typography
+The typography matrix balances brutal dungeon telemetry against high-speed ergonomic readability.
+
+- **Display & Headlines (`Space Grotesk`):** Angular, confident, and unapologetically geometric. Conveys the technological and ritualistic lore headers, dungeon depth counters, and game-over state screens.
+- **Body & Lore Narratives (`Plus Jakarta Sans`):** Warm, neutral, highly legible sans-serif providing friction-free digestion of ability descriptions, character monologues, and dungeon event options.
+- **Combat Telemetry & Metric Labels (`JetBrains Mono`):** Dedicated monospaced precision for dice rolls, combat damage feeds, cooldown ticks, currency totals, and equipment stats. Uppercase transformations (`label-mono-sm`) with expanded tracking define hardware-style HUD gauges.
+
+## Layout & Spacing
+The layout model employs a fluid 12-column responsive grid framed by persistent tactical HUD anchors. The screen perimeter stays reserved for atmospheric telemetry and quick-draw consumable belts.
+
+- **Desktop (>= 1280px):** 12-column layout. The central viewport hosts the live procedural encounter arena (6â€“8 columns), bordered by modular side rails (left: character vitals and equipment grid; right: live combat feed and dungeon floor map).
+- **Tablet (768px - 1279px):** 8-column layout. Dungeon action occupies the primary width; equipment and logs convert into collapsible frosted overlays or tabbed lower panels.
+- **Mobile (< 768px):** Single-column stacked layout with persistent top status bar (Health/Mana/Gold) and fixed thumb-zone bottom navigation for tactical action triggers, spell selection, and inventory drawers.
+
+Inner card components strictly follow a 4px/8px micro-spatial rhythm. Combat log entries lock to fixed line increments (`space-sm` gap) to guarantee smooth, jitter-free scrolling during high-frequency battle turns.
+
+## Elevation & Depth
+Elevation in this design system is created through physical refraction, chromatic rim lighting, and luminous backlighting rather than muddy dropped drop-shadows.
+
+- **Floor 0 (Abyssal Void):** Pure dark slate backdrop `#0B0F19` with subtle radial atmospheric vignettes indicating dungeon lighting (e.g., toxic green mist or torchlight amber fading at 12% opacity).
+- **Floor 1 (Structural Rail):** `rgba(17, 24, 39, 0.75)` backdrop with `backdrop-filter: blur(12px)` and a subtle 1px border of `rgba(255, 255, 255, 0.07)`. Used for navigation panels, persistent character frames, and combat chat containers.
+- **Floor 2 (Floating Action Cards & Slots):** `rgba(31, 41, 55, 0.85)` surface with `backdrop-filter: blur(16px)`, crowned with a top edge inner-highlight (`box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12)`).
+- **Floor 3 (Modals, Relic Inspect & Hover States):** Crisp glow projections. Hovering an active spell or legendary equipment triggers a diffuse aura `box-shadow: 0 0 24px -4px var(--rarity-glow, #F59E0B44)`.
+- **Z-Index Layering:** Canvas visualizer (0) -> Dungeon HUD panels (10) -> Floating tooltips & consumable trays (20) -> Full tactical pause & inventory overlays (30) -Üš]XØ[X[Ø\›š[™ÈšYÛ™]\È
+
+K‚‚ˆÈÈÚ\\Â•HÚ\H[™İXYÙH\Ù\È›İ[™Y™\ÜÎˆ˜
+˜\ÙH\™[HÈ
+HÈİšZÙHH˜[[˜ÙH™]ÙY[ˆ\›[Ü™YXİXØ[Z[]\HÛÛœÛÛ\È[™\™ÛÛ›ÛZXÈ[Ù\›ˆÛÙØ\™KˆÛÜ›™\œÈ\™HÛÙ[™Y[›İYÚÈ[İÈ˜\İš\İX[ØØ[›š[™ÈÚ]İ]ÜÚ[™ÈZ\ˆYXÚ[šXØ[Ú\Ù[YÚ\˜Xİ\‹‚‚‹H
+Š”š[X\HQ[™[È	ˆØ\™ÎŠŠˆÛÛ™šYİ\™YÚ]›İ[™Y[Ø
+\™[HÈMœ
+H›ÜˆXZ›Üˆœ˜[Z[™ÈÛÛZ[™\œÈÈ\İX›\ÚÛÛZ[›Y[YØZ[œİH[™š[š]H[™Ù[Ûˆ˜XÚÙÜ›İ[™‚‹H
+Š’[™[ÜHÛİÈ	ˆXİ[Ûˆ˜YÙ\ÎŠŠˆÙ]Èİ[™\™˜\ÙH˜Y]\È
+\™[HÈ
+KˆÜ]X\™HNŒH\ÜXİ˜][ÜÈ›İšYHXİ[HYXÚ[šXØ[Ûİ[™È›Üˆ][HXÛÛœË‚‹H
+Š”İ[Ûˆ›\ÚÜÈ	ˆš][ÈX™\ÎŠŠˆØ\İ[H[›Ü›\È
+›İ[™YY[
+H\™H™\Ù\™Y^Û\Ú]™[H›Üˆ[˜[ZXÈ™\Ûİ\˜ÙHš[˜\œÈ
+X[˜Kİ[Z[˜JH[™ÛÛœİ[XX›H›İ[™[ÈÈš\İX[HY™™\™[X]H\]ZY\ÚXØ[X]\ˆœ›ÛH\™Ü\İ[[™H\›[ÜˆÙX\‹‚‚ˆÈÈÛÛ\Û™[Â‚ˆÈÈÈ]ÛœÈ	ˆXİ[ÛˆšYÙÙ\œÂ‹H
+Š”š[X\H]XÚËĞÛÛ™š\›NŠŠˆYÚ[[Z[˜[˜ÙH[X™\ˆš[
+ÑNQL˜
+HÚ]™X\‹X›XÚÈ›Û^
+ÌŒŒNX
+Kš[š\ÚYÚ][ˆXİ]™HÜ[]š[HYÚYÚˆİ™\ˆ[š]X]\È[ˆ[[œÙH[X™\ˆİ]\ˆ]\˜H
+›Ş\ÚYİÎˆŒ™Ø˜JKMNLKJX
+K‚‹H
+Š”ÙXÛÛ™\HÈXİXØ[ŠŠˆ˜[œÛXÙ[Û\ÜÈİ\™˜XÙH
+™Ø˜JMKMKMKŒJX
+HÚ]HÜš\Ü\›Ü™\ˆ
+™Ø˜JKMNLK
+X
+Kˆ^[ˆ[X™\Èİ™\ˆÚYÈİ\™˜XÙHš[È™Ø˜JKMNLKŒMJX‚‹H
+Š‘›YHÈ^˜\™Xİ[ÛœÎŠŠˆY\Üš[\ÛÛˆØ\ÚÚ]XH›Ü™\ˆ
+ÑQ
+NÈXİ]™H™\ÜÈšYÙÙ\œÈHœšYYˆ[›™\ˆ™Y[ÙK‚‚ˆÈÈÈ[™[ÜHÛİÈ	ˆÜšYÂ‹HšYÚYÜ]X\™HX]š^ÛÛZ[™\œÈ
+MMœÜˆ
+H[˜Ø\ÙY[ˆ™Ø˜JMËÎKJXÚ]\[œÙ]›Ü™\œË‚‹H][H˜\š]H[›İYH[˜[ZXÈ[[Z[˜]YÛÜ›™\ˆYÜÈ[™›Ü™\œÎˆÛÛ[[Ûˆ
+Û]JK˜\™H
+[Y\˜[
+K\˜Ø[™H
+\œJK^]XËÓİ™\™ÜÙH
+[X™\ˆÛÛ
+K‚‹H˜YÙÙYÜˆXİ]™K\İ]HÛİÈ›ÙXÙH[ˆ[XİšXÈ™[Ûˆ\š[Y]\ˆ[ÙH[™[ˆ[]˜]Y˜XÚÙ›Ü›\‹‚‚ˆÈÈÈš][È	ˆ[[Y]HØ]YÙ\Â‹H
+ŠÜš[\ÛÛˆ˜\ŠŠˆÙYÛY[Y˜\ˆ][^š[™ÈH\šÈ™Y›İYÚ
+ÍLLX
+HÚ]šXœ˜[ÑQš[ˆX[ÜÜÈX]™\ÈH[\Ü˜\HÚÜİ]Ú]H˜Z[[™È˜\ˆ™Y›Ü™H\][™Ë‚‹H
+Š\˜Ø[™HX[˜HØ]YÙNŠŠˆY\[™YÛÈ›İYÚÚ]œš[X[ÎPÑ˜Ü˜YY[š[^Xš][™È[\›˜[Ø]™HÜØÚ[][Ûˆ\š[™ÈÜ[\™XYHİ]\Ë‚‹H
+Š•[[Y]H™XYİ]ÎŠŠˆİšXİ™]œ˜Z[œÈ[Û›ØX™[[™ÈZ\™YÚ]\\˜Ø\ÙHZ[šK]YÜÈ
+ÍÍÔ’UIX
+K‚‚ˆÈÈÈØ\™È	ˆ[˜Ûİ[\œÂ‹Hœ›ÜİYÛ\ÜÈÛXˆ
+™Ø˜JMËÎKJX
+H™X]\š[™È[ˆ\\ˆY][XÈYÚ\Ú[‹ˆ[˜Ûİ[\ˆ[™[^H[˜Ûİ[\œÈYÚYÚ[˜[ZXÈ™X][]™[›Ü™\œÎˆÛÛ›Üˆ[]H›ÜÜÙ\Ë[Y\˜[›Üˆ™[›Û[İ\ÈÜ™X]\™\Ë\œH›Üˆ[\Ú[Ûš\İË‚‚ˆÈÈÈÛÛX˜]ÙÈ™YY‹H[Û›ÜÜXÙY™\XØ[HİXÚÙY™X[][YHİ™X[KˆXXÚ[H\ÈÛÛÜ‹XÛÙYH]™[‚ˆHÜ™Y[ˆÌLNX›ÜˆÙ[‹ZX[È[™Y™œË‚ˆH™YÑQ›Üˆ[XYÙH™XÙZ]™Y‚ˆH[X™\ˆÑNQL˜›ÜˆÜš]XØ[İšZÙ\È[™Ûİ›ÜË‚ˆH\œHÎPÑ˜›ÜˆXYÚXÈØ\İ[™İ\œÙHXİ]˜][ÛœË‚‹HÛ[Ûİ\Ø\™]]Ë\ØÜ›ÛÚ]İXH›İÛK]Ë]ÜÜXÚ]HÜ˜YY[‚‚ˆÈÈÈ[œ]šY[È	ˆš[\ˆÚ\Â‹H
+Š”ÙX\˜Ú	ˆİ]Èš[\œÎŠŠˆ[Ú\È[ˆœ›ÜİYÛ]NÈÙ[XİYİ]H[[Z[˜]\ÈHÚ\Ú][ˆ[X™\ˆ›Ü™\ˆ[™ÛİÚ[™È^‚‹H
+ŠÛÛœÛÛH›Û\ÈÈ^[œ]ÎŠŠˆY\İ[šÙ[ˆ›İYÚ
+ÌŒŒNX
+HÚ]Ú\œ\›Ü™\ˆXİ]˜][™ÈÈÑNQL˜Ûˆ›Øİ\ËZ\™YÚ]H›[šÚ[™È\›Z[˜[\İ[H[Û›ÜÜXÙYØ\™]
